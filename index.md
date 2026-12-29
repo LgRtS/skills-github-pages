@@ -1,5 +1,5 @@
 ---
-title: Welcome to my blog, where i share my work on electronics and programming!
+title: LgRtS's blog!
 ---
 
 # Current Projects
