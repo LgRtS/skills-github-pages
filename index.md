@@ -1,9 +1,9 @@
 ---
-title: LgRtS's blog!
+title: Welcome to LgrTs's blog!
 ---
 
 # Current Projects
 
 - [ ] Morse-Code toy
 - [ ] Drone assisted pollution mapping
-- [x] Finances bot for personal use
+- [ ] Finances bot for personal use
